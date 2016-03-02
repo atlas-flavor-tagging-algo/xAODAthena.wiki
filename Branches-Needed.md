@@ -13,10 +13,20 @@ a track selection within the fat jet. We want to use the following algorithms:
 
 Within these algorithms, we want the following discriminants:
 
+Track based
+-----------
  - [x] MV2
- - [ ] JetFitter **TODO:** get list of useful variables from Yonatan Shlomi
+ - [ ] JetFitter **TODO:** get list of useful [variables from Yonatan Shlomi][ctag]
  - [ ] IP3D (pu, pb, pc)
  - [ ] SV1 **TODO:** add list of variables
+
+Calo based
+----------
+ - [ ] N-subjettiness
+ - [ ] C2, D2
+ - [ ] Jet Mass
+
+What kind of trimming should we use?
 
 Low Level Variables
 ===================
@@ -48,3 +58,6 @@ Muon
 ----
  - [ ] muon fit quality
  - [ ] track association
+
+
+[ctag]: https://indico.cern.ch/event/476372/contribution/2/attachments/1230759/1806100/c_tag_update_18_2_2016.pdf
