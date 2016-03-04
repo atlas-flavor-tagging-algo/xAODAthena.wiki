@@ -8,25 +8,29 @@ a track selection within the fat jet. We want to use the following algorithms:
 
  - [x] ExKt (with two subjets)
  - [ ] VR cone around track jets (need Nikola's Hack™)
- - [ ] Fixed R cone around track jets (probably don't need this at all)
+ - [ ] Fixed R cone around track jets, R = 0.2
  - [ ] K-means clustering of secondary vertices
 
-Within these algorithms, we want the following discriminants:
+Within these algorithms, we need several track-based discriminants:
 
-Track based
------------
+Per-subjet variables
+--------------------
  - [x] MV2
  - [ ] JetFitter **TODO:** get list of useful [variables from Yonatan Shlomi][ctag]
  - [ ] IP3D (pu, pb, pc)
  - [ ] SV1 **TODO:** add list of variables
+ - [ ] Subjet 4-vector
 
-Calo based
-----------
+Note that we need one of each for each tracking algorithm.
+
+Fat Jet variables
+-----------------
+ - [ ] Default trimming from jetetmiss (not a variable, but a TODO)
  - [ ] N-subjettiness
  - [ ] C2, D2
- - [ ] Jet Mass
-
-What kind of trimming should we use?
+ - [ ] Jet 4-vector
+ - [ ] Track-assisted mass
+ - [ ] MSV masses, dR (others?)
 
 Low Level Variables
 ===================
@@ -34,9 +38,9 @@ Low Level Variables
 Tracking
 --------
  - [x] non-lifetime-signed d0, z0
- - [ ] track parameters
+ - [ ] other track parameters (q/p, phi, theta)
  - [ ] track covariance
- - [ ] track quality
+ - [ ] track quality (number of hits in each subdetector, chi2)
 
 Vertex
 ------
@@ -52,12 +56,14 @@ Note that we always want position and covariance, and associated tracks
 Calo Clusters
 -------------
  - [ ] Cluster **TODO:** figure out the parameterization
- - [ ] Calo cells?
+ - [ ] Calo cells (not now)
 
 Muon
 ----
  - [ ] muon fit quality
  - [ ] track association
-
+ - [ ] energy deposition in calo
+ - [ ] MS hits
+ - [ ] ID-MS match quality
 
 [ctag]: https://indico.cern.ch/event/476372/contribution/2/attachments/1230759/1806100/c_tag_update_18_2_2016.pdf
