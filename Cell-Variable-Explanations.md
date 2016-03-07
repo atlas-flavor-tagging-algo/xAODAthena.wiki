@@ -1,4 +1,4 @@
-There seems to be a [very nice paper][paper] that explains what all these calo-cell variables mean. Here's a breakdown:
+There seems to be a [very nice paper][paper] that explains what all these [calo-cell variables listed on LXR][lxr] mean. Here's a breakdown:
 
  - `clusterSize`: No idea, is always 11
  - `ISOLATION`: explained in 4.2.5 of the linked paper
@@ -14,3 +14,4 @@ There seems to be a [very nice paper][paper] that explains what all these calo-c
  - `FIRST_ENG_DENS`: **No idea**
 
 [paper]: https://cds.cern.ch/record/1967028
+[lxr]: http://acode-browser2.usatlas.bnl.gov/lxr-rel20/source/atlas/Calorimeter/CaloRec/python/CaloClusterTopoGetter.py#0200
